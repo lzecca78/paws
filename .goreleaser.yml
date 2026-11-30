@@ -36,6 +36,9 @@ release:
     name: paws
   draft: false
   prerelease: auto
+  # Re-running a release must be idempotent: delete and re-upload assets that
+  # already exist on the GitHub release instead of failing with HTTP 422.
+  replace_existing_artifacts: true
 
 homebrew_casks:
   - name: paws
