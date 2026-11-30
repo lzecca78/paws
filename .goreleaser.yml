@@ -48,12 +48,13 @@ homebrew_casks:
       owner: lzecca78
       name: homebrew-paws
     hooks:
+      # Requires GoReleaser >= v2.19.0: Homebrew deprecated `postflight` and
+      # `uninstall_postflight` in favour of the declarative `*_steps` stanzas.
       post:
-        install: |
-          if system_command("/usr/bin/xattr", args: ["-h"]).exit_status == 0
+        install_steps: |
+          on_macos do
             # remove quarantine attribute so macOS Gatekeeper allows the binary to run
-            system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/paws"]
+            run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/paws"], must_succeed: false
           end
-          system_command "/bin/ln", args: ["-sf", "#{staged_path}/_paws", "#{HOMEBREW_PREFIX}/bin/_paws"]
-        uninstall: |
-          system_command "/bin/rm", args: ["#{HOMEBREW_PREFIX}/bin/_paws"]
+          # same as the previous postflight `ln -sf`; Homebrew removes it on uninstall
+          symlink "{{ .StagedPath }}/_paws", "bin/_paws", target_base: :homebrew_prefix, overwrite: true, remove_on_uninstall: true
