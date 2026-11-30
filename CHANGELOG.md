@@ -1,4 +1,44 @@
 
+## 0.4.3 - 2026-11-30
+
+
+Full Changelog: https://github.com/lzecca78/paws/compare/0.4.2...0.4.3
+
+
+### 🧹 Chores
+
+- Idempotent goreleaser (a77b7980e053a17701009884c5d0ea6397e492ff)
+
+## 0.4.2 - 2026-11-30
+
+
+Full Changelog: https://github.com/lzecca78/paws/compare/0.4.1...0.4.2
+
+
+### 🧹 Chores
+
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (4f1a2eabdbcb3df0d76d3eeda9222b442159fafe)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (86f8180a2a6b956889a3dd9f62e01745e5aaf088)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (822e56d5ed262b8f82ccd3c391d86d00b8708dd5)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (8883494b4d9e145915114af8f13524a082537c82)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (f817a704147a1219c10822d962e53454935ebbc7)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (cbcf43e835815e5e13b443f892d460d4ac5d3709)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (e0f9118e9dab8c4679180a8a4140c3e2f6ac6143)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (911133dcd9503eb569c02a99e5f8d1ca29003a0a)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (8fb05323a92d60d7aed56674a0e632e0a0eeabb4)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2 from 1.47.4 to 1.47.5 (c3531521fc37718c1d2a9604013d4f9c70639940)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (44d444c52b7f9d6c9e0dfd7131c4f2c708389fde)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (771147ce3fb56b9857b6ccf9fa131ac25aaf58a0)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (e9f92a6e2aafb5e8fdad49847937257031c2fde0)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (3c0b138d3f2bbfbc545498428948f45ae0d2173d)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (40788aa2acbf6d35045571e5a05cb8ac8d73c1ce)
+- *(deps)* Bump gopkg.in/ini.v1 from 1.67.3 to 1.68.0 (a99b8b45d7a233adb4dd983a6bcf1f410f34d023)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (e27370797382f929194d16d06c1c10d89bc3672d)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (4f3c9461204e7173e7488ecf6aede17855126247)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/config (5b1977ee3dfa1f8aea7a8bd573d151f0e36710f0)
+- *(deps)* Bump github.com/aws/aws-sdk-go-v2/service/sts (05ec4bc540c7eb86760446bdaa3cec5f7c3e4ef4)
+- Updated config to latest goreleaser (650018d14cd540d41a2b9bf08dd9890240880152)
+
 ## 0.4.1 - 2026-09-06
 
 
